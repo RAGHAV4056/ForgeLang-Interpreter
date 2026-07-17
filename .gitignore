@@ -1,0 +1,14 @@
+# Build folders
+bin/
+obj/
+
+# Executables
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Code::Blocks generated files
+*.depend
+*.layout
