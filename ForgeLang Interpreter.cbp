@@ -36,6 +36,9 @@
 		<Unit filename="Lexer(Tokenizer)/Token.h" />
 		<Unit filename="Lexer(Tokenizer)/Tokenizer.cpp" />
 		<Unit filename="Lexer(Tokenizer)/Tokenizer.h" />
+		<Unit filename="Parser/AST.h" />
+		<Unit filename="Parser/Parser.cpp" />
+		<Unit filename="Parser/Parser.h" />
 		<Unit filename="main.cpp" />
 		<Extensions />
 	</Project>
